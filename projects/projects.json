@@ -88,5 +88,15 @@
       "view": "",
       "code": "https://github.com/buildwithsubhash/Python-Hangman"
     }
+  },
+  {
+    "name": "EveryDay AI labs",
+    "desc": "Free and premium AI resources for everyday work.\nPrompt packs, templates and guides we sell on Gumroad, plus the AI tools and websites we actually use. Start with what is free.",
+    "category": "basicweb",
+    "image": "everyday-ai-labs-mx3fd8w6.webp",
+    "links": {
+      "view": "https://everyday-ailabs.netlify.app/",
+      "code": "https://github.com/buildwithsubhash/everyday-ai-labs"
+    }
   }
 ]
